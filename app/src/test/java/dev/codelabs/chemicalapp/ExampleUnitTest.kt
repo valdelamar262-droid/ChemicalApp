@@ -1,4 +1,4 @@
-package com.humberto.chemicalapp
+package dev.codelabs.chemicalapp
 
 import org.junit.Test
 

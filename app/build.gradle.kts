@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.humberto.chemicalapp"
+    namespace = "com.codelabs.chemicalapp"
     compileSdk {
         version = release(36) {
             minorApiLevel = 1
@@ -11,7 +11,7 @@ android {
     }
 
     defaultConfig {
-        applicationId = "com.humberto.chemicalapp"
+        applicationId = "com.codelabs.chemicalapp"
         minSdk = 24
         targetSdk = 36
         versionCode = 1
